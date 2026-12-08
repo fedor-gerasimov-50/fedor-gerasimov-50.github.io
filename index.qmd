@@ -35,6 +35,7 @@ I received my M.A. in Mathematics from Rice University in 2026 and my B.Sc. in A
 
 ## Latest News
 
+- **November 2026** --- I passed my Ph.D. candidacy exam.
 - **August 2026** --- I received my M.A. in Mathematics from Rice University.
 - **June 2026** --- I attended the [42nd International Symposium on Computational Geometry (SoCG 2026)](https://cgweek26.computational-geometry.org/){target="_blank" rel="noopener"} at Rutgers University in New Brunswick, New Jersey.
 - **May 2026** --- I passed my final qualifying exam in Analysis.
