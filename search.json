@@ -98,34 +98,6 @@
     "text": "Title:\nExploring Local Solution Manifolds of Nonlinear Least Squares Problems\n\n\nAbstract:\nThis poster presents a characterization of the local solution manifold of rank-deficient nonlinear least squares problems, in which the Jacobian has constant rank in a neighborhood of a solution. We also present an initial approach to computationally exploring the local solution manifold. Parameter estimation problems in some computational neuron models lead to nonlinear least squares problems of this type. Identifying local solution manifolds provides important information to neuroscientists. The proposed characterization of the local solution manifold is based on the constant rank theorem and on a subset selection algorithm. A version of the Levenberg-Marquardt algorithm using subset selection is used to compute local solutions. The approach is used to compute local solution manifolds in an HCN channel model."
   },
   {
-    "objectID": "CV.html",
-    "href": "CV.html",
-    "title": "CV",
-    "section": "",
-    "text": "Download CV"
-  },
-  {
-    "objectID": "CV.html#education",
-    "href": "CV.html#education",
-    "title": "CV",
-    "section": "Education",
-    "text": "Education\n\nPh.D. in Mathematics, Rice University (expected 2028)\nPh.D. in Computational Applied Mathematics and Operations Research (2023-2025)\nB.Sc. in Applied Mathematics and Computer Science, Moscow Institute of Physics and Technology (2019 — 2023)"
-  },
-  {
-    "objectID": "CV.html#publications",
-    "href": "CV.html#publications",
-    "title": "CV",
-    "section": "Publications",
-    "text": "Publications\nF. Gerasimov, A. Shutov “On An Interesting Circle in a Triangle” (2019)"
-  },
-  {
-    "objectID": "CV.html#awards",
-    "href": "CV.html#awards",
-    "title": "CV",
-    "section": "Awards",
-    "text": "Awards\n\nRussian National Mathematics Olympiad, Silver Medal (2019)"
-  },
-  {
     "objectID": "files/publications/max-sum-matchings.html",
     "href": "files/publications/max-sum-matchings.html",
     "title": "Maximum-sum matchings of points",
